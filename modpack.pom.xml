@@ -18,13 +18,13 @@
     <dependency>
       <groupId>org.cyclops.cyclopscore</groupId>
       <artifactId>cyclopscore-1.21.1-neoforge</artifactId>
-      <version>1.30.5-1336</version>
+      <version>1.31.0-1401</version>
     </dependency>
 
     <dependency>
       <groupId>org.cyclops.evilcraft</groupId>
       <artifactId>evilcraft-1.21.1-neoforge</artifactId>
-      <version>1.2.103-1237</version>
+      <version>1.2.104-1304</version>
     </dependency>
   </dependencies>
 
